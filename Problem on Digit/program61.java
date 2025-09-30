@@ -1,0 +1,48 @@
+/*
+Enter number
+4
+Sum of factor are3
+
+ */
+import java.util.*;
+class Number
+{
+    public int SumFactor(int iNo)
+    {
+     int iCnt = 0;
+     int iSum = 0;
+     for(iCnt = 1;iCnt<= iNo/2;iCnt++)
+     
+     {
+        if(iNo % iCnt == 0)
+        {
+            iSum = iSum + iCnt;
+        }
+        
+     }
+    return iSum;
+    
+    }
+     
+ 
+}
+
+class program61
+{
+    public static void main(String[] args) 
+    {
+      
+      
+     Scanner sobj = new Scanner(System.in);
+     System.out.println("Enter number");
+     int iValue = sobj.nextInt(); 
+     Number nobj = new Number();
+     int iRet =nobj.SumFactor(iValue);
+     System.out.println("Sum of factor are"+iRet);
+     
+     
+     
+     }
+     
+
+}
